@@ -31,23 +31,23 @@ msgstr "Frequenza aggiornamento video"
 
 msgctxt "#30002"
 msgid "Display Rotation"
-msgstr "Rotazione display"
+msgstr "Rotazione Display"
 
 msgctxt "#30003"
 msgid "Color Depth (Restart Required)"
-msgstr "Profondità colore (riavvio richiesto)"
+msgstr "Profondità Colore (Restart Richiesto)"
 
 msgctxt "#30004"
 msgid "LCD Ghosting Filter"
-msgstr "Filtro per ghosting LCD"
+msgstr "Filtro Lcd Ghosting"
 
 msgctxt "#30005"
 msgid "Frameskip"
-msgstr "Salto fotogrammi"
+msgstr "Salta fotogramma"
 
 msgctxt "#30006"
 msgid "Frameskip Threshold (%)"
-msgstr "Soglia di salto fotogrammi (%)"
+msgstr "Soglia Frameskip (%)"
 
 msgctxt "#30007"
 msgid "CPU Overclock Multiplier"
@@ -87,7 +87,7 @@ msgstr "Auto"
 
 msgctxt "#30016"
 msgid "Disabled"
-msgstr "Disabilitato"
+msgstr "disabled"
 
 msgctxt "#30017"
 msgid "Clockwise"
@@ -135,7 +135,7 @@ msgstr "Valori più alti possono ridurre i rallentamenti dei giochi. ATTENZIONE:
 
 msgctxt "#30028"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i fotogrammi quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Soglia di salto fotogrammi (%)'."
+msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i quadri quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Frameskip Threshold (%)'."
 
 msgctxt "#30029"
 msgid "Manual"
@@ -143,7 +143,7 @@ msgstr "Manuale"
 
 msgctxt "#30030"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr "Quando 'Salto fotogrammi' è impostato su 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i fotogrammi verranno saltati. Valori più alti riducono il rischio di crepitii, ma causano un salto più frequente dei fotogrammi."
+msgstr "Quando 'Frameskip' è impostato a 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i frame verranno saltati. Valori più elevati riducono il rischio di crepitii audio saltando i frame più frequentemente."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
