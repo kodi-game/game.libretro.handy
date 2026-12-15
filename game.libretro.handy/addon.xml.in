@@ -27,6 +27,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Atari - Lynx (Handy)</summary>
 		<summary lang="cs_CZ">Atari - Lynx (Handy)</summary>
 		<summary lang="da_DK">Atari - Lynx (Handy)</summary>
 		<summary lang="en_GB">Atari - Lynx (Handy)</summary>
@@ -36,6 +37,7 @@
 		<summary lang="ru_RU">Atari — Lynx (Handy)</summary>
 		<summary lang="sv_SE">Atari - Lynx (Handy)</summary>
 		<summary lang="zh_CN">雅达利 - Lynx (Handy)</summary>
+		<description lang="ca_ES">Handy és un emulador d&apos;Atari Lynx de K. Wilkins per a Windows 95/98/NT/2000/XP.</description>
 		<description lang="cs_CZ">Handy je emulátor Atari Lynx od K. Wilkinse pro Windows 95/98/NT/2000/XP.</description>
 		<description lang="da_DK">Handy er en Atari Lynx-emulator af K. Wilkins til Windows 95/98/NT/2000/XP.</description>
 		<description lang="de_DE">Handy ist ein Atari-Lynx-Emulator von K. Wilkins für Windows 95/98/NT/2000/XP.</description>
